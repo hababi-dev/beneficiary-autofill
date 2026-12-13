@@ -559,7 +559,7 @@
             </div>
             <button type="button" id="save">حفظ توقيت اليوم المحدد</button>
             <small id="info">عند تعذّر مطابقة البلد، يختار المساعد الصين مؤقتًا ثم يتحقق من الدولة بعد السويفت. يقتصر العنوان على أول 35 خانة.</small>
-            <small>مساعد المستفيد <span id="version">3.3.0</span></small>
+            <small>مساعد المستفيد · الإصدار <span id="version">3.3.0</span></small>
           </div>
           <small id="offHours" hidden>خارج ساعات التعبئة. اضغط على الساعة لتعديل التوقيت.</small>
           <div id="entry">
