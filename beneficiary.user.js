@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Auto Fill Bank Beneficiary (Custom Daily Schedule & Always USD)
 // @namespace    http://tampermonkey.net/
-// @version      3.3.1
+// @version      3.3.2
 // @updateURL    https://raw.githubusercontent.com/hababi-dev/beneficiary-autofill/release/beneficiary.meta.js
 // @downloadURL  https://raw.githubusercontent.com/hababi-dev/beneficiary-autofill/release/beneficiary.user.js
 // @description  أيقونة دائمة وتعبئة متدرجة تبدأ بالدولة ثم الدولار الأمريكي ثم السويفت ثم بيانات المستفيد
@@ -559,7 +559,7 @@
             </div>
             <button type="button" id="save">حفظ توقيت اليوم المحدد</button>
             <small id="info">عند تعذّر مطابقة البلد، يختار المساعد الصين مؤقتًا ثم يتحقق من الدولة بعد السويفت. يقتصر العنوان على أول 35 خانة.</small>
-            <small>مساعد المستفيد <span id="version">3.3.1</span></small>
+            <small>مساعد المستفيد · الإصدار <span id="version">3.3.2</span></small>
           </div>
           <small id="offHours" hidden>خارج ساعات التعبئة. اضغط على الساعة لتعديل التوقيت.</small>
           <div id="entry">
